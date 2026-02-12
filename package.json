@@ -1,0 +1,25 @@
+{
+  "name": "xhs-auto-poster-scheme-b",
+  "version": "1.0.0",
+  "description": "小红书自动发文系统 - 方案 B：扩展 MCP Server",
+  "main": "dist/server.js",
+  "scripts": {
+    "build": "tsc",
+    "dev": "ts-node --transpile-only src/server.ts",
+    "start": "node dist/server.js",
+    "playwright:install": "npx playwright install chromium"
+  },
+  "dependencies": {
+    "@modelcontextprotocol/sdk": "^1.26.0",
+    "playwright": "^1.49.0",
+    "axios": "^1.7.0",
+    "cheerio": "^1.0.0-rc.12",
+    "uuid": "^9.0.1",
+    "zod": "^4.3.6"
+  },
+  "devDependencies": {
+    "@types/node": "^20.10.0",
+    "typescript": "^5.7.0",
+    "ts-node": "^10.9.2"
+  }
+}
